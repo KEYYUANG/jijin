@@ -2088,9 +2088,9 @@
     "updated": "2026-12-03"
   },
   "002121": {
-    "tier": "D",
-    "pending": "A",
-    "force_refresh": false,
+    "tier": "A",
+    "pending": null,
+    "force_refresh": true,
     "updated": "2026-12-03"
   },
   "002124": {
@@ -2426,7 +2426,7 @@
   "002910": {
     "tier": "C",
     "pending": null,
-    "force_refresh": true,
+    "force_refresh": false,
     "updated": "2026-12-03"
   },
   "002939": {
@@ -2946,9 +2946,9 @@
     "updated": "2026-12-03"
   },
   "004959": {
-    "tier": "C",
-    "pending": "B",
-    "force_refresh": false,
+    "tier": "B",
+    "pending": null,
+    "force_refresh": true,
     "updated": "2026-12-03"
   },
   "004997": {
@@ -6980,7 +6980,7 @@
   "012153": {
     "tier": "C",
     "pending": null,
-    "force_refresh": true,
+    "force_refresh": false,
     "updated": "2026-12-03"
   },
   "012155": {
@@ -7796,7 +7796,7 @@
   "014038": {
     "tier": "C",
     "pending": null,
-    "force_refresh": true,
+    "force_refresh": false,
     "updated": "2026-12-03"
   },
   "014057": {
@@ -8030,7 +8030,7 @@
   "014771": {
     "tier": "B",
     "pending": null,
-    "force_refresh": true,
+    "force_refresh": false,
     "updated": "2026-12-03"
   },
   "014772": {
@@ -9560,7 +9560,7 @@
   "166002": {
     "tier": "B",
     "pending": null,
-    "force_refresh": true,
+    "force_refresh": false,
     "updated": "2026-12-03"
   },
   "166005": {
@@ -10580,7 +10580,7 @@
   "483003": {
     "tier": "D",
     "pending": null,
-    "force_refresh": true,
+    "force_refresh": false,
     "updated": "2026-12-03"
   },
   "487016": {
