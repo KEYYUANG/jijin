@@ -1,10 +1,10 @@
 {
   "000017": {
-    "date": "2026-12-04",
-    "calmar": 0.11010543936086388,
+    "date": "2026-12-07",
+    "calmar": 0.11146212179548681,
     "quadrant": "大盘成长",
     "manager_changes": 1.0,
-    "manager_tenure": 0.24914442162902123
+    "manager_tenure": 0.25735797399041754
   },
   "000058": {
     "date": "2026-11-14",
@@ -49,39 +49,39 @@
     "manager_tenure": 9.297741273100616
   },
   "000390": {
-    "date": "2026-12-04",
-    "calmar": 0.2190468703628631,
+    "date": "2026-12-07",
+    "calmar": 0.2165490876147216,
     "quadrant": "大盘成长",
     "manager_changes": 1.0,
-    "manager_tenure": 1.730321697467488
+    "manager_tenure": 1.7385352498288844
   },
   "000418": {
-    "date": "2026-12-04",
-    "calmar": 0.058700067818649906,
+    "date": "2026-12-07",
+    "calmar": 0.06625743561728749,
     "quadrant": "小盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 4.0657084188911705
+    "manager_tenure": 4.073921971252567
   },
   "000534": {
-    "date": "2026-12-04",
-    "calmar": 0.12358411460268598,
+    "date": "2026-12-07",
+    "calmar": 0.12748615376993025,
     "quadrant": "大盘成长",
     "manager_changes": 1.0,
-    "manager_tenure": 1.0349075975359343
+    "manager_tenure": 1.0431211498973305
   },
   "000598": {
-    "date": "2026-12-04",
-    "calmar": 0.24432785492435313,
+    "date": "2026-12-07",
+    "calmar": 0.24906813902038216,
     "quadrant": "大盘成长",
     "manager_changes": 1.0,
-    "manager_tenure": 1.0349075975359343
+    "manager_tenure": 1.0431211498973305
   },
   "000628": {
-    "date": "2026-12-04",
-    "calmar": 0.19313726969801676,
+    "date": "2026-12-07",
+    "calmar": 0.20077081594243468,
     "quadrant": "小盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 8.229979466119097
+    "manager_tenure": 8.238193018480493
   },
   "000743": {
     "date": "2026-11-14",
@@ -98,11 +98,11 @@
     "manager_tenure": 5.801505817932923
   },
   "000893": {
-    "date": "2026-12-04",
-    "calmar": 0.321239634874836,
+    "date": "2026-12-07",
+    "calmar": 0.3107011618939458,
     "quadrant": "小盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 7.761806981519507
+    "manager_tenure": 7.770020533880904
   },
   "000916": {
     "date": "2026-11-14",
@@ -112,25 +112,25 @@
     "manager_tenure": 5.563312799452429
   },
   "000940": {
-    "date": "2026-12-04",
-    "calmar": 0.26802242663894515,
+    "date": "2026-12-07",
+    "calmar": 0.28013606880292335,
     "quadrant": "大盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 11.863107460643395
+    "manager_tenure": 11.871321013004792
   },
   "000965": {
-    "date": "2026-12-04",
-    "calmar": 0.1287219220163508,
+    "date": "2026-12-07",
+    "calmar": 0.1390281484233463,
     "quadrant": "小盘价值",
     "manager_changes": 1.0,
-    "manager_tenure": 2.565366187542779
+    "manager_tenure": 2.5735797399041753
   },
   "001018": {
-    "date": "2026-12-04",
-    "calmar": 0.1134362456931491,
+    "date": "2026-12-07",
+    "calmar": 0.11969556279277581,
     "quadrant": "大盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 11.808350444900753
+    "manager_tenure": 11.816563997262149
   },
   "001068": {
     "date": "2026-11-14",
@@ -140,18 +140,18 @@
     "manager_tenure": 5.160848733744011
   },
   "001071": {
-    "date": "2026-12-04",
-    "calmar": 0.11846289333131524,
+    "date": "2026-12-07",
+    "calmar": 0.11790643963007363,
     "quadrant": "大盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 10.20123203285421
+    "manager_tenure": 10.209445585215606
   },
   "001076": {
-    "date": "2026-12-04",
-    "calmar": 0.3910722298621994,
+    "date": "2026-12-07",
+    "calmar": 0.38872559028339015,
     "quadrant": "大盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 4.892539356605065
+    "manager_tenure": 4.900752908966461
   },
   "001097": {
     "date": "2026-11-14",
@@ -161,11 +161,11 @@
     "manager_tenure": 3.24435318275154
   },
   "001122": {
-    "date": "2026-12-04",
-    "calmar": 1.1192348902718294,
+    "date": "2026-12-07",
+    "calmar": 1.125810227616571,
     "quadrant": "中盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 8.232717316906228
+    "manager_tenure": 8.240930869267626
   },
   "001162": {
     "date": "2026-11-14",
@@ -182,11 +182,11 @@
     "manager_tenure": 1.215605749486653
   },
   "001183": {
-    "date": "2026-12-04",
-    "calmar": 0.3937547880668514,
+    "date": "2026-12-07",
+    "calmar": 0.3939756970006772,
     "quadrant": "小盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 6.55441478439425
+    "manager_tenure": 6.562628336755647
   },
   "001190": {
     "date": "2026-11-14",
@@ -196,32 +196,32 @@
     "manager_tenure": 2.138261464750171
   },
   "001208": {
-    "date": "2026-12-04",
-    "calmar": 0.19246045744617427,
+    "date": "2026-12-07",
+    "calmar": 0.1879528499356872,
     "quadrant": "小盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 3.7727583846680357
+    "manager_tenure": 3.780971937029432
   },
   "001230": {
-    "date": "2026-12-04",
-    "calmar": 0.17082575015163395,
+    "date": "2026-12-07",
+    "calmar": 0.16783047327194303,
     "quadrant": "小盘成长",
     "manager_changes": 1.0,
-    "manager_tenure": 0.27104722792607805
+    "manager_tenure": 0.2792607802874743
   },
   "001247": {
-    "date": "2026-12-04",
-    "calmar": 0.9716609713665874,
+    "date": "2026-12-07",
+    "calmar": 0.9698079640812008,
     "quadrant": "小盘平衡",
     "manager_changes": 0.0,
-    "manager_tenure": 6.275154004106776
+    "manager_tenure": 6.283367556468172
   },
   "001249": {
-    "date": "2026-12-04",
-    "calmar": 1.391020996664009,
+    "date": "2026-12-07",
+    "calmar": 1.383317034124213,
     "quadrant": "中盘平衡",
     "manager_changes": 1.0,
-    "manager_tenure": 0.7282683093771389
+    "manager_tenure": 0.7364818617385352
   },
   "001336": {
     "date": "2026-11-14",
@@ -231,11 +231,11 @@
     "manager_tenure": 2.8774811772758384
   },
   "001342": {
-    "date": "2026-12-04",
-    "calmar": 1.3122179041539188,
+    "date": "2026-12-07",
+    "calmar": 1.30814215972153,
     "quadrant": "小盘成长",
     "manager_changes": 1.0,
-    "manager_tenure": 1.571526351813826
+    "manager_tenure": 1.5797399041752225
   },
   "001345": {
     "date": "2026-11-16",
@@ -266,11 +266,11 @@
     "manager_tenure": 3.1457905544147846
   },
   "001422": {
-    "date": "2026-12-04",
-    "calmar": 0.561022672711004,
+    "date": "2026-12-07",
+    "calmar": 0.5613382279282948,
     "quadrant": "中盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 5.262149212867898
+    "manager_tenure": 5.270362765229295
   },
   "001427": {
     "date": "2026-11-14",
@@ -287,25 +287,25 @@
     "manager_tenure": 0.2327173169062286
   },
   "001433": {
-    "date": "2026-12-04",
-    "calmar": 1.4016742453283888,
+    "date": "2026-12-07",
+    "calmar": 1.3934702888826802,
     "quadrant": "中盘平衡",
     "manager_changes": 0.0,
-    "manager_tenure": 4.328542094455853
+    "manager_tenure": 4.336755646817249
   },
   "001484": {
-    "date": "2026-12-04",
-    "calmar": 0.1744457112122482,
+    "date": "2026-12-07",
+    "calmar": 0.17479681078280584,
     "quadrant": "大盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 3.802874743326489
+    "manager_tenure": 3.811088295687885
   },
   "001488": {
-    "date": "2026-12-04",
-    "calmar": 0.1211807717472168,
+    "date": "2026-12-07",
+    "calmar": 0.1209166767522494,
     "quadrant": "小盘成长",
     "manager_changes": 1.0,
-    "manager_tenure": 1.6837782340862424
+    "manager_tenure": 1.6919917864476386
   },
   "001506": {
     "date": "2026-11-14",
@@ -315,11 +315,11 @@
     "manager_tenure": 6.499657768651608
   },
   "001528": {
-    "date": "2026-12-04",
-    "calmar": 0.088713354550539,
+    "date": "2026-12-07",
+    "calmar": 0.088763218757721,
     "quadrant": "小盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 11.0362765229295
+    "manager_tenure": 11.044490075290897
   },
   "001535": {
     "date": "2026-11-14",
@@ -329,25 +329,25 @@
     "manager_tenure": 4.361396303901437
   },
   "001562": {
-    "date": "2026-12-04",
-    "calmar": 1.2093412799807102,
+    "date": "2026-12-07",
+    "calmar": 1.2141340103628337,
     "quadrant": "中盘成长",
     "manager_changes": 1.0,
-    "manager_tenure": 1.571526351813826
+    "manager_tenure": 1.5797399041752225
   },
   "001564": {
-    "date": "2026-12-04",
-    "calmar": 0.36319165786367597,
+    "date": "2026-12-07",
+    "calmar": 0.3661840372362184,
     "quadrant": "小盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 10.847364818617386
+    "manager_tenure": 10.855578370978781
   },
   "001570": {
-    "date": "2026-12-04",
-    "calmar": 0.6033547957809584,
+    "date": "2026-12-07",
+    "calmar": 0.5930328124968451,
     "quadrant": "中盘价值",
     "manager_changes": 1.0,
-    "manager_tenure": 1.4757015742642026
+    "manager_tenure": 1.483915126625599
   },
   "001609": {
     "date": "2026-11-14",
@@ -371,18 +371,18 @@
     "manager_tenure": 2.4996577686516086
   },
   "001672": {
-    "date": "2026-12-04",
-    "calmar": 0.09156706448096447,
+    "date": "2026-12-07",
+    "calmar": 0.09865410107530605,
     "quadrant": "大盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 9.10609171800137
+    "manager_tenure": 9.114305270362765
   },
   "001678": {
-    "date": "2026-12-04",
-    "calmar": 0.18300180536253263,
+    "date": "2026-12-07",
+    "calmar": 0.17698819319241915,
     "quadrant": "大盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 3.679671457905544
+    "manager_tenure": 3.6878850102669403
   },
   "001682": {
     "date": "2026-11-14",
@@ -406,130 +406,130 @@
     "manager_tenure": 1.8179329226557153
   },
   "001743": {
-    "date": "2026-12-04",
-    "calmar": 0.20948729907395505,
+    "date": "2026-12-07",
+    "calmar": 0.21138004250819223,
     "quadrant": "大盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 3.1211498973305956
+    "manager_tenure": 3.1293634496919918
   },
   "001744": {
-    "date": "2026-12-04",
-    "calmar": 0.3854999732465458,
+    "date": "2026-12-07",
+    "calmar": 0.39140730577711025,
     "quadrant": "大盘成长",
     "manager_changes": 1.0,
-    "manager_tenure": 2.642026009582478
+    "manager_tenure": 2.650239561943874
   },
   "001801": {
-    "date": "2026-12-04",
-    "calmar": 0.2337826185570155,
+    "date": "2026-12-07",
+    "calmar": 0.23561332175614078,
     "quadrant": "小盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 4.120465434633813
+    "manager_tenure": 4.128678986995209
   },
   "001835": {
-    "date": "2026-12-04",
-    "calmar": 1.3167688401335238,
+    "date": "2026-12-07",
+    "calmar": 1.3125922265658918,
     "quadrant": "大盘平衡",
     "manager_changes": 0.0,
-    "manager_tenure": 3.2251882272416155
+    "manager_tenure": 3.2334017796030117
   },
   "001892": {
-    "date": "2026-12-04",
-    "calmar": 0.23576372732466727,
+    "date": "2026-12-07",
+    "calmar": 0.24316265614918497,
     "quadrant": "大盘成长",
     "manager_changes": 1.0,
-    "manager_tenure": 1.0349075975359343
+    "manager_tenure": 1.0431211498973305
   },
   "001898": {
-    "date": "2026-12-04",
-    "calmar": 0.1479985442922381,
+    "date": "2026-12-07",
+    "calmar": 0.15100880671413092,
     "quadrant": "小盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 3.14031485284052
+    "manager_tenure": 3.1485284052019167
   },
   "001917": {
-    "date": "2026-12-04",
-    "calmar": 0.39553884109072845,
+    "date": "2026-12-07",
+    "calmar": 0.4006622790185767,
     "quadrant": "小盘平衡",
     "manager_changes": 0.0,
-    "manager_tenure": 10.72142368240931
+    "manager_tenure": 10.729637234770705
   },
   "001959": {
-    "date": "2026-12-04",
-    "calmar": 0.26495080054010706,
+    "date": "2026-12-07",
+    "calmar": 0.2639379312201483,
     "quadrant": "大盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 4.202600958247776
+    "manager_tenure": 4.210814510609172
   },
   "002049": {
-    "date": "2026-12-04",
-    "calmar": 0.32483291167570233,
+    "date": "2026-12-07",
+    "calmar": 0.3266104782150878,
     "quadrant": "小盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 3.370294318959617
+    "manager_tenure": 3.378507871321013
   },
   "002095": {
-    "date": "2026-12-04",
-    "calmar": 0.10923966005072212,
+    "date": "2026-12-07",
+    "calmar": 0.10905074314466605,
     "quadrant": "大盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 6.316221765913758
+    "manager_tenure": 6.324435318275154
   },
   "002137": {
-    "date": "2026-12-04",
-    "calmar": 0.08717100560779226,
+    "date": "2026-12-07",
+    "calmar": 0.0981967737593405,
     "quadrant": "小盘价值",
     "manager_changes": 1.0,
-    "manager_tenure": 2.431211498973306
+    "manager_tenure": 2.439425051334702
   },
   "002289": {
-    "date": "2026-12-04",
-    "calmar": 0.37405997775472766,
+    "date": "2026-12-07",
+    "calmar": 0.38960507559170066,
     "quadrant": "大盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 3.890485968514716
+    "manager_tenure": 3.898699520876112
   },
   "002350": {
-    "date": "2026-12-04",
-    "calmar": 0.09327263982486828,
+    "date": "2026-12-07",
+    "calmar": 0.09631886178752673,
     "quadrant": "大盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 5.316906228610541
+    "manager_tenure": 5.325119780971937
   },
   "002450": {
-    "date": "2026-12-04",
-    "calmar": 0.18402587717690322,
+    "date": "2026-12-07",
+    "calmar": 0.19419016522086346,
     "quadrant": "中盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 10.258726899383984
+    "manager_tenure": 10.26694045174538
   },
   "002597": {
-    "date": "2026-12-04",
-    "calmar": 0.22924184425466432,
+    "date": "2026-12-07",
+    "calmar": 0.24243231364144904,
     "quadrant": "小盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 5.946611909650924
+    "manager_tenure": 5.95482546201232
   },
   "002833": {
-    "date": "2026-12-04",
-    "calmar": 0.41709124317601004,
+    "date": "2026-12-07",
+    "calmar": 0.41395199855438713,
     "quadrant": "小盘平衡",
     "manager_changes": 0.0,
-    "manager_tenure": 5.5249828884325805
+    "manager_tenure": 5.533196440793977
   },
   "002910": {
-    "date": "2026-12-04",
-    "calmar": 0.5978375474187505,
+    "date": "2026-12-07",
+    "calmar": 0.6076615998293634,
     "quadrant": "大盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 6.283367556468172
+    "manager_tenure": 6.291581108829569
   },
   "002980": {
-    "date": "2026-12-04",
-    "calmar": 0.12727552857246247,
+    "date": "2026-12-07",
+    "calmar": 0.1330486859407979,
     "quadrant": "大盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 3.6632443531827517
+    "manager_tenure": 3.671457905544148
   },
   "003165": {
     "date": "2026-11-27",
@@ -539,109 +539,109 @@
     "manager_tenure": 6.513347022587269
   },
   "003189": {
-    "date": "2026-12-04",
-    "calmar": 0.6851520158869903,
+    "date": "2026-12-07",
+    "calmar": 0.6985917271901813,
     "quadrant": "小盘成长",
     "manager_changes": 1.0,
-    "manager_tenure": 0.621492128678987
+    "manager_tenure": 0.6297056810403833
   },
   "003396": {
-    "date": "2026-12-04",
-    "calmar": 0.1743454550913079,
+    "date": "2026-12-07",
+    "calmar": 0.16837967848326413,
     "quadrant": "小盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 4.386036960985626
+    "manager_tenure": 4.394250513347022
   },
   "003591": {
-    "date": "2026-12-04",
-    "calmar": 1.1239139446484312,
+    "date": "2026-12-07",
+    "calmar": 1.1201411764378784,
     "quadrant": "中盘平衡",
     "manager_changes": 0.0,
-    "manager_tenure": 3.299110198494182
+    "manager_tenure": 3.3073237508555784
   },
   "003598": {
-    "date": "2026-12-04",
-    "calmar": 0.6656675834155473,
+    "date": "2026-12-07",
+    "calmar": 0.6665451221982873,
     "quadrant": "小盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 7.704312114989733
+    "manager_tenure": 7.712525667351129
   },
   "003624": {
-    "date": "2026-12-04",
-    "calmar": 0.08725561290016043,
+    "date": "2026-12-07",
+    "calmar": 0.09494164506220719,
     "quadrant": "大盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 3.564681724845996
+    "manager_tenure": 3.572895277207392
   },
   "003692": {
-    "date": "2026-12-04",
-    "calmar": 1.0924937245662916,
+    "date": "2026-12-07",
+    "calmar": 1.0902930138200058,
     "quadrant": "中盘平衡",
     "manager_changes": 0.0,
-    "manager_tenure": 3.704312114989733
+    "manager_tenure": 3.7125256673511293
   },
   "003822": {
-    "date": "2026-12-04",
-    "calmar": 0.07766910037838172,
+    "date": "2026-12-07",
+    "calmar": 0.0882560423241047,
     "quadrant": "小盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 7.879534565366187
+    "manager_tenure": 7.887748117727583
   },
   "003839": {
-    "date": "2026-12-04",
-    "calmar": 0.3252182633256884,
+    "date": "2026-12-07",
+    "calmar": 0.3358142996057289,
     "quadrant": "中盘价值",
     "manager_changes": 1.0,
-    "manager_tenure": 1.6536618754277892
+    "manager_tenure": 1.6618754277891854
   },
   "004010": {
-    "date": "2026-12-04",
-    "calmar": 0.9069430760107666,
+    "date": "2026-12-07",
+    "calmar": 0.9049909644585231,
     "quadrant": "小盘价值",
     "manager_changes": 1.0,
-    "manager_tenure": 2.537987679671458
+    "manager_tenure": 2.546201232032854
   },
   "004206": {
-    "date": "2026-12-04",
-    "calmar": 0.6621941872977498,
+    "date": "2026-12-07",
+    "calmar": 0.6622498620017245,
     "quadrant": "小盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 6.926762491444216
+    "manager_tenure": 6.934976043805612
   },
   "004335": {
-    "date": "2026-12-04",
-    "calmar": 0.17695370813376704,
+    "date": "2026-12-07",
+    "calmar": 0.17892183218514646,
     "quadrant": "小盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 3.1978097193702943
+    "manager_tenure": 3.2060232717316905
   },
   "004641": {
-    "date": "2026-12-04",
-    "calmar": 0.10540221049671852,
+    "date": "2026-12-07",
+    "calmar": 0.1121222440673653,
     "quadrant": "大盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 7.208761122518823
+    "manager_tenure": 7.216974674880219
   },
   "004685": {
-    "date": "2026-12-04",
-    "calmar": 1.1879014214148809,
+    "date": "2026-12-07",
+    "calmar": 1.1868628502535716,
     "quadrant": "小盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 9.05407255304586
+    "manager_tenure": 9.062286105407255
   },
   "004814": {
-    "date": "2026-12-04",
-    "calmar": 0.2002304048608193,
+    "date": "2026-12-07",
+    "calmar": 0.20530963379078834,
     "quadrant": "大盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 5.812457221081451
+    "manager_tenure": 5.820670773442847
   },
   "005094": {
-    "date": "2026-12-04",
-    "calmar": 0.2673505009703386,
+    "date": "2026-12-07",
+    "calmar": 0.2708888572619155,
     "quadrant": "小盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 8.955509924709103
+    "manager_tenure": 8.9637234770705
   },
   "005109": {
     "date": "2026-12-04",
@@ -651,151 +651,151 @@
     "manager_tenure": 3.4962354551676933
   },
   "005161": {
-    "date": "2026-12-04",
-    "calmar": 0.18320694267161136,
+    "date": "2026-12-07",
+    "calmar": 0.19063724965896678,
     "quadrant": "小盘价值",
     "manager_changes": 1.0,
-    "manager_tenure": 2.943189596167009
+    "manager_tenure": 2.951403148528405
   },
   "005443": {
-    "date": "2026-12-04",
-    "calmar": 0.2773738098122342,
+    "date": "2026-12-07",
+    "calmar": 0.27879789224830365,
     "quadrant": "小盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 3.912388774811773
+    "manager_tenure": 3.920602327173169
   },
   "005576": {
-    "date": "2026-12-04",
-    "calmar": 0.7967058669692887,
+    "date": "2026-12-07",
+    "calmar": 0.760294418214418,
     "quadrant": "大盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 8.7419575633128
+    "manager_tenure": 8.750171115674195
   },
   "005660": {
-    "date": "2026-12-04",
-    "calmar": 0.2614342659319924,
+    "date": "2026-12-07",
+    "calmar": 0.2684419152333368,
     "quadrant": "大盘价值",
     "manager_changes": 1.0,
-    "manager_tenure": 2.6995208761122518
+    "manager_tenure": 2.707734428473648
   },
   "006025": {
-    "date": "2026-12-04",
-    "calmar": 0.4123587480050654,
+    "date": "2026-12-07",
+    "calmar": 0.4102385257407412,
     "quadrant": "大盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 3.370294318959617
+    "manager_tenure": 3.378507871321013
   },
   "006274": {
-    "date": "2026-12-04",
-    "calmar": 0.18640071723192306,
+    "date": "2026-12-07",
+    "calmar": 0.18734290449007068,
     "quadrant": "小盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 7.014373716632443
+    "manager_tenure": 7.02258726899384
   },
   "006603": {
-    "date": "2026-12-04",
-    "calmar": 0.18997954086894295,
+    "date": "2026-12-07",
+    "calmar": 0.1840998728290912,
     "quadrant": "小盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 4.199863107460644
+    "manager_tenure": 4.20807665982204
   },
   "006904": {
-    "date": "2026-12-04",
-    "calmar": 0.08128566802388854,
+    "date": "2026-12-07",
+    "calmar": 0.08836701884173519,
     "quadrant": "中盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 7.5509924709103355
+    "manager_tenure": 7.559206023271732
   },
   "006921": {
-    "date": "2026-12-04",
-    "calmar": 0.1717088447452728,
+    "date": "2026-12-07",
+    "calmar": 0.17216883077176853,
     "quadrant": "大盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 6.036960985626283
+    "manager_tenure": 6.04517453798768
   },
   "007449": {
-    "date": "2026-12-04",
-    "calmar": 0.1111988177621828,
+    "date": "2026-12-07",
+    "calmar": 0.11714649485964662,
     "quadrant": "大盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 5.385352498288843
+    "manager_tenure": 5.393566050650239
   },
   "007592": {
-    "date": "2026-12-04",
-    "calmar": 0.21109206306354658,
+    "date": "2026-12-07",
+    "calmar": 0.20514120725783544,
     "quadrant": "小盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 4.9281314168377826
+    "manager_tenure": 4.936344969199179
   },
   "008134": {
-    "date": "2026-12-04",
-    "calmar": 0.3469208309504516,
+    "date": "2026-12-07",
+    "calmar": 0.3409769824107308,
     "quadrant": "大盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 6.965092402464066
+    "manager_tenure": 6.973305954825462
   },
   "008261": {
-    "date": "2026-12-04",
-    "calmar": 0.3376140703391652,
+    "date": "2026-12-07",
+    "calmar": 0.35162054194829284,
     "quadrant": "中盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 4.043805612594114
+    "manager_tenure": 4.05201916495551
   },
   "008269": {
-    "date": "2026-12-04",
-    "calmar": 0.3695125492556941,
+    "date": "2026-12-07",
+    "calmar": 0.3783019347109281,
     "quadrant": "小盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 6.929500342231348
+    "manager_tenure": 6.937713894592744
   },
   "008271": {
-    "date": "2026-12-04",
-    "calmar": 0.1290331315312278,
+    "date": "2026-12-07",
+    "calmar": 0.13686984590211812,
     "quadrant": "小盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 6.945927446954141
+    "manager_tenure": 6.954140999315538
   },
   "008283": {
-    "date": "2026-12-04",
-    "calmar": 0.09456567618513056,
+    "date": "2026-12-07",
+    "calmar": 0.0865496817541154,
     "quadrant": "小盘成长",
     "manager_changes": 1.0,
-    "manager_tenure": 2.757015742642026
+    "manager_tenure": 2.7652292950034223
   },
   "008318": {
-    "date": "2026-12-04",
-    "calmar": 0.06902286305144514,
+    "date": "2026-12-07",
+    "calmar": 0.0731447384834071,
     "quadrant": "大盘成长",
     "manager_changes": 1.0,
-    "manager_tenure": 2.11088295687885
+    "manager_tenure": 2.1190965092402463
   },
   "008347": {
-    "date": "2026-12-04",
-    "calmar": 0.12057899190898322,
+    "date": "2026-12-07",
+    "calmar": 0.13520857057538302,
     "quadrant": "小盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 6.9486652977412735
+    "manager_tenure": 6.95687885010267
   },
   "008923": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "calmar": 0.2607125035750131,
     "quadrant": "小盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 4.933607118412047
+    "manager_tenure": 4.941820670773443
   },
   "009394": {
-    "date": "2026-12-04",
-    "calmar": 0.21173074406992717,
+    "date": "2026-12-07",
+    "calmar": 0.20703291344956587,
     "quadrant": "大盘价值",
     "manager_changes": 1.0,
-    "manager_tenure": 0.9007529089664613
+    "manager_tenure": 0.9089664613278576
   },
   "009689": {
-    "date": "2026-12-04",
-    "calmar": 1.9255238797167,
+    "date": "2026-12-07",
+    "calmar": 1.91879321367496,
     "quadrant": "小盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 4.328542094455853
+    "manager_tenure": 4.336755646817249
   },
   "010064": {
     "date": "2026-11-23",
@@ -805,32 +805,32 @@
     "manager_tenure": 2.639288158795346
   },
   "010338": {
-    "date": "2026-12-04",
-    "calmar": 0.1102270438679462,
+    "date": "2026-12-07",
+    "calmar": 0.10734974923889004,
     "quadrant": "小盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 4.9253935660506505
+    "manager_tenure": 4.933607118412047
   },
   "010460": {
-    "date": "2026-12-04",
-    "calmar": 0.11510407273783742,
+    "date": "2026-12-07",
+    "calmar": 0.12116899938451223,
     "quadrant": "大盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 6.023271731690623
+    "manager_tenure": 6.031485284052019
   },
   "010469": {
-    "date": "2026-12-04",
-    "calmar": 0.07112183662254457,
+    "date": "2026-12-07",
+    "calmar": 0.07469302969526567,
     "quadrant": "小盘价值",
     "manager_changes": 1.0,
-    "manager_tenure": 2.6694045174537986
+    "manager_tenure": 2.6776180698151952
   },
   "010994": {
-    "date": "2026-12-04",
-    "calmar": 0.1179222095760451,
+    "date": "2026-12-07",
+    "calmar": 0.12378297186099975,
     "quadrant": "小盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 4.82135523613963
+    "manager_tenure": 4.829568788501026
   },
   "011220": {
     "date": "2026-11-30",
@@ -840,39 +840,39 @@
     "manager_tenure": 5.823408624229979
   },
   "011826": {
-    "date": "2026-12-04",
-    "calmar": 0.09513843944020747,
+    "date": "2026-12-07",
+    "calmar": 0.0968759485939026,
     "quadrant": "小盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 4.4106776180698155
+    "manager_tenure": 4.418891170431212
   },
   "011830": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "calmar": 0.11688527010071637,
     "quadrant": "小盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 4.85968514715948
+    "manager_tenure": 4.867898699520876
   },
   "011834": {
-    "date": "2026-12-04",
-    "calmar": 0.3929609012562189,
+    "date": "2026-12-07",
+    "calmar": 0.3949149933608631,
     "quadrant": "小盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 5.385352498288843
+    "manager_tenure": 5.393566050650239
   },
   "012064": {
-    "date": "2026-12-04",
-    "calmar": 0.09692203696123823,
+    "date": "2026-12-07",
+    "calmar": 0.09842986516653274,
     "quadrant": "大盘成长",
     "manager_changes": 1.0,
-    "manager_tenure": 2.6694045174537986
+    "manager_tenure": 2.6776180698151952
   },
   "012153": {
-    "date": "2026-12-04",
-    "calmar": 0.08982439108899128,
+    "date": "2026-12-07",
+    "calmar": 0.09709019653795553,
     "quadrant": "大盘成长",
     "manager_changes": 1.0,
-    "manager_tenure": 0.3860369609856263
+    "manager_tenure": 0.3942505133470226
   },
   "012294": {
     "date": "2026-11-27",
@@ -882,18 +882,18 @@
     "manager_tenure": 5.240246406570842
   },
   "012350": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "calmar": 0.26776761409478805,
     "quadrant": "大盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 3.7262149212867897
+    "manager_tenure": 3.7344284736481863
   },
   "012578": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "calmar": 0.18615106376696777,
     "quadrant": "大盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 4.952772073921971
+    "manager_tenure": 4.960985626283367
   },
   "012839": {
     "date": "2026-11-18",
@@ -903,81 +903,81 @@
     "manager_tenure": 1.754962354551677
   },
   "013107": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "calmar": 0.4922385985827717,
     "quadrant": "大盘成长",
     "manager_changes": 1.0,
-    "manager_tenure": 2.4175222450376452
+    "manager_tenure": 2.425735797399042
   },
   "013166": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "calmar": 0.1669519946791424,
     "quadrant": "大盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 4.848733744010952
+    "manager_tenure": 4.856947296372348
   },
   "013247": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "calmar": 0.09383996290194913,
     "quadrant": "小盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 5.193702943189596
+    "manager_tenure": 5.201916495550993
   },
   "013463": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "calmar": 0.39220813226790274,
     "quadrant": "小盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 5.021218343600274
+    "manager_tenure": 5.02943189596167
   },
   "013465": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "calmar": 0.28369977987559347,
     "quadrant": "小盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 5.086926762491444
+    "manager_tenure": 5.0951403148528405
   },
   "013641": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "calmar": 0.16542120538850297,
     "quadrant": "大盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 5.106091718001369
+    "manager_tenure": 5.114305270362765
   },
   "013680": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "calmar": 0.05545305232671401,
     "quadrant": "大盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 4.331279945242985
+    "manager_tenure": 4.339493497604381
   },
   "013853": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "calmar": 0.6535074542256175,
     "quadrant": "小盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 4.492813141683778
+    "manager_tenure": 4.501026694045175
   },
   "014038": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "calmar": 0.16484850387253283,
     "quadrant": "小盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 4.988364134154689
+    "manager_tenure": 4.996577686516085
   },
   "014207": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "calmar": 0.05676805300909335,
     "quadrant": "大盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 4.930869267624915
+    "manager_tenure": 4.939082819986311
   },
   "014317": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "calmar": 0.35396564705806166,
     "quadrant": "小盘成长",
     "manager_changes": 1.0,
-    "manager_tenure": 0.621492128678987
+    "manager_tenure": 0.6297056810403833
   },
   "014325": {
     "date": "2026-11-30",
@@ -987,151 +987,151 @@
     "manager_tenure": 4.917180013689254
   },
   "014329": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "calmar": 0.12765176405156445,
     "quadrant": "中盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 3.685147159479808
+    "manager_tenure": 3.693360711841205
   },
   "014339": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "calmar": 0.2783584400885877,
     "quadrant": "小盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 4.930869267624915
+    "manager_tenure": 4.939082819986311
   },
   "014727": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "calmar": 0.4177526294332233,
     "quadrant": "大盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 4.818617385352498
+    "manager_tenure": 4.826830937713894
   },
   "014771": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "calmar": 0.569115268426858,
     "quadrant": "大盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 3.57015742642026
+    "manager_tenure": 3.578370978781656
   },
   "014772": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "calmar": 0.5303897345452683,
     "quadrant": "大盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 3.57015742642026
+    "manager_tenure": 3.578370978781656
   },
   "014792": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "calmar": 0.07166641567646993,
     "quadrant": "小盘成长",
     "manager_changes": 1.0,
-    "manager_tenure": 1.056810403832991
+    "manager_tenure": 1.0650239561943875
   },
   "015245": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "calmar": 0.6324890029654893,
     "quadrant": "小盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 4.394250513347022
+    "manager_tenure": 4.402464065708419
   },
   "015368": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "calmar": 0.6871873204874541,
     "quadrant": "大盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 3.7645448323066395
+    "manager_tenure": 3.7727583846680357
   },
   "015564": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "calmar": 0.4909597781567309,
     "quadrant": "小盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 4.186173853524983
+    "manager_tenure": 4.1943874058863795
   },
   "016464": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "calmar": 0.07855953537553947,
     "quadrant": "小盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 4.240930869267625
+    "manager_tenure": 4.249144421629021
   },
   "016626": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "calmar": 0.2442896715090669,
     "quadrant": "大盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 3.972621492128679
+    "manager_tenure": 3.980835044490075
   },
   "016840": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "calmar": 0.29732914221574447,
     "quadrant": "小盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 3.8767967145790556
+    "manager_tenure": 3.885010266940452
   },
   "017043": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "calmar": 0.7015876601256531,
     "quadrant": "小盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 3.978097193702943
+    "manager_tenure": 3.9863107460643397
   },
   "017086": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "calmar": 0.48998288037057336,
     "quadrant": "中盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 3.7481177275838466
+    "manager_tenure": 3.756331279945243
   },
   "017303": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "calmar": 0.16494929089814178,
     "quadrant": "小盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 3.6057494866529773
+    "manager_tenure": 3.6139630390143735
   },
   "017667": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "calmar": 0.12257405167575168,
     "quadrant": "小盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 3.6878850102669403
+    "manager_tenure": 3.696098562628337
   },
   "017826": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "calmar": 0.27394207151132016,
     "quadrant": "小盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 3.7180013689253935
+    "manager_tenure": 3.7262149212867897
   },
   "017876": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "calmar": 0.24344481299643259,
     "quadrant": "小盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 3.7180013689253935
+    "manager_tenure": 3.7262149212867897
   },
   "017881": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "calmar": 0.3721451594987052,
     "quadrant": "小盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 3.189596167008898
+    "manager_tenure": 3.1978097193702943
   },
   "017987": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "calmar": 0.25203229190917614,
     "quadrant": "大盘成长",
     "manager_changes": 1.0,
-    "manager_tenure": 1.4537987679671458
+    "manager_tenure": 1.462012320328542
   },
   "017998": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "calmar": 0.5652835575779259,
     "quadrant": "中盘价值",
     "manager_changes": 1.0,
-    "manager_tenure": 0.8542094455852156
+    "manager_tenure": 0.8624229979466119
   },
   "018124": {
     "date": "2026-11-20",
@@ -1141,102 +1141,102 @@
     "manager_tenure": 3.5482546201232035
   },
   "018130": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "calmar": 0.4061411780484714,
     "quadrant": "小盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 3.679671457905544
+    "manager_tenure": 3.6878850102669403
   },
   "018381": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "calmar": 0.6697387581209355,
     "quadrant": "大盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 3.055441478439425
+    "manager_tenure": 3.0636550308008212
   },
   "018409": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "calmar": 0.47908912659217173,
     "quadrant": "大盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 3.488021902806297
+    "manager_tenure": 3.4962354551676933
   },
   "018446": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "calmar": 0.11274659809726602,
     "quadrant": "小盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 3.477070499657769
+    "manager_tenure": 3.485284052019165
   },
   "018504": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "calmar": 0.9025133986575814,
     "quadrant": "大盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 3.266255989048597
+    "manager_tenure": 3.274469541409993
   },
   "019457": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "calmar": 0.48938945091406977,
     "quadrant": "中盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 3.1129363449691994
+    "manager_tenure": 3.1211498973305956
   },
   "019888": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "calmar": 0.8682085251046924,
     "quadrant": "小盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 3.055441478439425
+    "manager_tenure": 3.0636550308008212
   },
   "040025": {
-    "date": "2026-12-04",
-    "calmar": 0.15035894510166073,
+    "date": "2026-12-07",
+    "calmar": 0.16592919421872437,
     "quadrant": "大盘成长",
     "manager_changes": 1.0,
-    "manager_tenure": 1.5797399041752225
+    "manager_tenure": 1.5879534565366187
   },
   "080005": {
-    "date": "2026-12-04",
-    "calmar": 0.3199354760262553,
+    "date": "2026-12-07",
+    "calmar": 0.3253693922284191,
     "quadrant": "小盘价值",
     "manager_changes": 1.0,
-    "manager_tenure": 1.3114305270362765
+    "manager_tenure": 1.319644079397673
   },
   "090007": {
-    "date": "2026-12-04",
-    "calmar": 0.3754758299041064,
+    "date": "2026-12-07",
+    "calmar": 0.38524757580658797,
     "quadrant": "小盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 6.699520876112252
+    "manager_tenure": 6.707734428473648
   },
   "090013": {
-    "date": "2026-12-04",
-    "calmar": 0.4308546666029462,
+    "date": "2026-12-07",
+    "calmar": 0.4392967470256618,
     "quadrant": "小盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 6.891170431211499
+    "manager_tenure": 6.899383983572895
   },
   "090019": {
-    "date": "2026-12-04",
-    "calmar": 0.2938229867580792,
+    "date": "2026-12-07",
+    "calmar": 0.29512489582138574,
     "quadrant": "小盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 8.438056125941136
+    "manager_tenure": 8.446269678302533
   },
   "110005": {
-    "date": "2026-12-04",
-    "calmar": 0.14550658627004104,
+    "date": "2026-12-07",
+    "calmar": 0.15177344318164487,
     "quadrant": "大盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 5.516769336071184
+    "manager_tenure": 5.5249828884325805
   },
   "121010": {
-    "date": "2026-12-04",
-    "calmar": 0.2625456559006571,
+    "date": "2026-12-07",
+    "calmar": 0.25867012646676796,
     "quadrant": "小盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 6.379192334017796
+    "manager_tenure": 6.3874058863791925
   },
   "160215": {
     "date": "2026-11-30",
@@ -1246,46 +1246,46 @@
     "manager_tenure": 0.6461327857631759
   },
   "161222": {
-    "date": "2026-12-04",
-    "calmar": 0.1524464934939877,
+    "date": "2026-12-07",
+    "calmar": 0.1483038390913653,
     "quadrant": "小盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 9.963039014373717
+    "manager_tenure": 9.971252566735114
   },
   "161810": {
-    "date": "2026-12-04",
-    "calmar": 0.18456662731883391,
+    "date": "2026-12-07",
+    "calmar": 0.181015267766779,
     "quadrant": "大盘价值",
     "manager_changes": 1.0,
-    "manager_tenure": 0.9007529089664613
+    "manager_tenure": 0.9089664613278576
   },
   "161912": {
-    "date": "2026-12-04",
-    "calmar": 0.19238341306336312,
+    "date": "2026-12-07",
+    "calmar": 0.1967787301593895,
     "quadrant": "小盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 7.707049965776865
+    "manager_tenure": 7.715263518138261
   },
   "166002": {
-    "date": "2026-12-04",
-    "calmar": 0.13482638161515156,
+    "date": "2026-12-07",
+    "calmar": 0.13595823404426016,
     "quadrant": "小盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 5.138945927446954
+    "manager_tenure": 5.147159479808351
   },
   "167002": {
-    "date": "2026-12-04",
-    "calmar": 0.15785559438024277,
+    "date": "2026-12-07",
+    "calmar": 0.1746124788809058,
     "quadrant": "大盘成长",
     "manager_changes": 1.0,
-    "manager_tenure": 2.943189596167009
+    "manager_tenure": 2.951403148528405
   },
   "210009": {
-    "date": "2026-12-04",
-    "calmar": 0.11561968485235545,
+    "date": "2026-12-07",
+    "calmar": 0.12280926826207615,
     "quadrant": "中盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 7.690622861054073
+    "manager_tenure": 7.698836413415469
   },
   "240004": {
     "date": "2026-11-30",
@@ -1295,123 +1295,123 @@
     "manager_tenure": 18.699520876112253
   },
   "240022": {
-    "date": "2026-12-04",
-    "calmar": 0.07522280327483685,
+    "date": "2026-12-07",
+    "calmar": 0.07973164412153352,
     "quadrant": "中盘价值",
     "manager_changes": 1.0,
-    "manager_tenure": 1.2539356605065024
+    "manager_tenure": 1.2621492128678986
   },
   "260117": {
-    "date": "2026-12-04",
-    "calmar": 0.1653422771204485,
+    "date": "2026-12-07",
+    "calmar": 0.16579110693852972,
     "quadrant": "大盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 4.695414099931554
+    "manager_tenure": 4.70362765229295
   },
   "470009": {
-    "date": "2026-12-04",
-    "calmar": 0.10076569639867762,
+    "date": "2026-12-07",
+    "calmar": 0.10250025368825044,
     "quadrant": "大盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 10.732375085557837
+    "manager_tenure": 10.740588637919233
   },
   "519007": {
-    "date": "2026-12-04",
-    "calmar": 0.29060519421118797,
+    "date": "2026-12-07",
+    "calmar": 0.2895143604287765,
     "quadrant": "小盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 3.030800821355236
+    "manager_tenure": 3.0390143737166326
   },
   "519029": {
-    "date": "2026-12-04",
-    "calmar": 0.0652928642043793,
+    "date": "2026-12-07",
+    "calmar": 0.07352372741267145,
     "quadrant": "大盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 6.477754962354552
+    "manager_tenure": 6.485968514715948
   },
   "519185": {
-    "date": "2026-12-04",
-    "calmar": 0.4599332483370396,
+    "date": "2026-12-07",
+    "calmar": 0.44772274158039826,
     "quadrant": "小盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 6.04517453798768
+    "manager_tenure": 6.053388090349076
   },
   "519191": {
-    "date": "2026-12-04",
-    "calmar": 0.48218189000487455,
+    "date": "2026-12-07",
+    "calmar": 0.46967282723282755,
     "quadrant": "小盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 6.04517453798768
+    "manager_tenure": 6.053388090349076
   },
   "519195": {
-    "date": "2026-12-04",
-    "calmar": 0.23024875203984296,
+    "date": "2026-12-07",
+    "calmar": 0.23494439180391247,
     "quadrant": "小盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 11.329226557152635
+    "manager_tenure": 11.33744010951403
   },
   "519196": {
-    "date": "2026-12-04",
-    "calmar": 0.2858882386159027,
+    "date": "2026-12-07",
+    "calmar": 0.2913031064931043,
     "quadrant": "小盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 10.855578370978781
+    "manager_tenure": 10.863791923340179
   },
   "519212": {
-    "date": "2026-12-04",
-    "calmar": 0.6133967382629316,
+    "date": "2026-12-07",
+    "calmar": 0.5971403088034094,
     "quadrant": "小盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 6.04517453798768
+    "manager_tenure": 6.053388090349076
   },
   "519756": {
-    "date": "2026-12-04",
-    "calmar": 0.06207855134564988,
+    "date": "2026-12-07",
+    "calmar": 0.06082354171960843,
     "quadrant": "小盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 11.485284052019164
+    "manager_tenure": 11.493497604380561
   },
   "540007": {
-    "date": "2026-12-04",
-    "calmar": 0.11728518217294977,
+    "date": "2026-12-07",
+    "calmar": 0.12621671025997477,
     "quadrant": "小盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 3.4086242299794662
+    "manager_tenure": 3.4168377823408624
   },
   "580001": {
-    "date": "2026-12-04",
-    "calmar": 0.11737446504635253,
+    "date": "2026-12-07",
+    "calmar": 0.11539389769768842,
     "quadrant": "大盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 3.3045859000684463
+    "manager_tenure": 3.3127994524298425
   },
   "630002": {
-    "date": "2026-12-04",
-    "calmar": 0.21669635105827575,
+    "date": "2026-12-07",
+    "calmar": 0.2126320215646253,
     "quadrant": "大盘成长",
     "manager_changes": 1.0,
-    "manager_tenure": 1.730321697467488
+    "manager_tenure": 1.7385352498288844
   },
   "630008": {
-    "date": "2026-12-04",
-    "calmar": 0.07189675659371636,
+    "date": "2026-12-07",
+    "calmar": 0.0739275175977062,
     "quadrant": "大盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 3.912388774811773
+    "manager_tenure": 3.920602327173169
   },
   "673110": {
-    "date": "2026-12-04",
-    "calmar": 0.0874725247132042,
+    "date": "2026-12-07",
+    "calmar": 0.08433579445997626,
     "quadrant": "小盘成长",
     "manager_changes": 1.0,
-    "manager_tenure": 2.598220396988364
+    "manager_tenure": 2.6064339493497606
   },
   "952004": {
-    "date": "2026-12-04",
-    "calmar": 0.16790454824138432,
+    "date": "2026-12-07",
+    "calmar": 0.16540733603477015,
     "quadrant": "大盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 3.6303901437371664
+    "manager_tenure": 3.6386036960985626
   },
   "018916": {
     "date": "2026-11-15",
@@ -1428,18 +1428,18 @@
     "manager_tenure": 3.167693360711841
   },
   "007303": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "calmar": 0.48203006164269036,
     "quadrant": "小盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 3.047227926078029
+    "manager_tenure": 3.055441478439425
   },
   "011698": {
-    "date": "2026-12-04",
-    "calmar": 0.19226460267704681,
+    "date": "2026-12-07",
+    "calmar": 0.18921164596672604,
     "quadrant": "小盘成长",
     "manager_changes": 1.0,
-    "manager_tenure": 1.9356605065023955
+    "manager_tenure": 1.943874058863792
   },
   "017973": {
     "date": "2026-11-27",
@@ -1449,18 +1449,18 @@
     "manager_tenure": 3.671457905544148
   },
   "001723": {
-    "date": "2026-12-04",
-    "calmar": 0.2965340838248109,
+    "date": "2026-12-07",
+    "calmar": 0.3020674632863014,
     "quadrant": "大盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 4.544832306639288
+    "manager_tenure": 4.553045859000685
   },
   "001044": {
-    "date": "2026-12-04",
-    "calmar": 0.07758633589269386,
+    "date": "2026-12-07",
+    "calmar": 0.07086529004347937,
     "quadrant": "大盘价值",
     "manager_changes": 0.0,
-    "manager_tenure": 9.648186173853524
+    "manager_tenure": 9.656399726214921
   },
   "011822": {
     "date": "2026-11-30",
@@ -1498,31 +1498,38 @@
     "manager_tenure": 9.979466119096509
   },
   "001072": {
-    "date": "2026-12-04",
-    "calmar": 0.13776786037104471,
+    "date": "2026-12-07",
+    "calmar": 0.1510275840150181,
     "quadrant": "大盘成长",
     "manager_changes": 1.0,
-    "manager_tenure": 1.5797399041752225
+    "manager_tenure": 1.5879534565366187
   },
   "007343": {
-    "date": "2026-12-04",
-    "calmar": 0.3578315452772567,
+    "date": "2026-12-07",
+    "calmar": 0.37052586595196574,
     "quadrant": "大盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 4.865160848733744
+    "manager_tenure": 4.87337440109514
   },
   "019354": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "calmar": 0.7278414923507193,
     "quadrant": "小盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 3.0006844626967832
+    "manager_tenure": 3.0088980150581794
   },
   "019384": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "calmar": 0.2879147026298426,
     "quadrant": "小盘成长",
     "manager_changes": 0.0,
-    "manager_tenure": 3.0006844626967832
+    "manager_tenure": 3.0088980150581794
+  },
+  "000270": {
+    "date": "2026-12-07",
+    "calmar": 0.24462485169815884,
+    "quadrant": "小盘价值",
+    "manager_changes": 1.0,
+    "manager_tenure": 2.5571526351813825
   }
 }
