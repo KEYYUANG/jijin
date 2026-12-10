@@ -4678,5 +4678,10 @@
     "reason": "净值序列不足(1)",
     "last_try": "2026-12-07",
     "attempts": 1
+  },
+  "029532": {
+    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
+    "last_try": "2026-12-10",
+    "attempts": 1
   }
 }
