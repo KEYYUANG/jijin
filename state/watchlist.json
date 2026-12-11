@@ -2358,5 +2358,23 @@
     "entry_manager_tenure": 0.3066392881587953,
     "entry_aum_chg": -0.2025,
     "last_check": "entered"
+  },
+  "013552": {
+    "fund_code": "013552",
+    "fund_name": "汇添富成长领先混合A",
+    "status": "watching",
+    "trigger_reason": "significant_drift",
+    "trigger_flags": "",
+    "enter_date": "2026-12-11",
+    "review_deadline": "2027-06-11",
+    "periods": 0,
+    "last_review": "2026-12-11",
+    "entry_calmar": 0.030603783676340132,
+    "entry_calmar_source": "entry_value",
+    "entry_quadrant": "中盘成长",
+    "entry_manager_changes": 0.0,
+    "entry_manager_tenure": 5.002053388090349,
+    "entry_aum_chg": -0.22329999999999997,
+    "last_check": "entered"
   }
 }
