@@ -2376,5 +2376,23 @@
     "entry_manager_tenure": 5.002053388090349,
     "entry_aum_chg": -0.22329999999999997,
     "last_check": "entered"
+  },
+  "019505": {
+    "fund_code": "019505",
+    "fund_name": "国泰海通中证1000优选股票发起A",
+    "status": "watching",
+    "trigger_reason": "significant_drift",
+    "trigger_flags": "",
+    "enter_date": "2026-12-12",
+    "review_deadline": "2027-06-12",
+    "periods": 0,
+    "last_review": "2026-12-12",
+    "entry_calmar": 0.4264541849472145,
+    "entry_calmar_source": "entry_value",
+    "entry_quadrant": "小盘成长",
+    "entry_manager_changes": 0.0,
+    "entry_manager_tenure": 3.0006844626967832,
+    "entry_aum_chg": -0.0565,
+    "last_check": "entered"
   }
 }
