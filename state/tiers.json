@@ -800,7 +800,7 @@
   "001018": {
     "tier": "B",
     "pending": null,
-    "force_refresh": true,
+    "force_refresh": false,
     "updated": "2026-12-16"
   },
   "001028": {
@@ -7124,7 +7124,7 @@
   "012350": {
     "tier": "B",
     "pending": null,
-    "force_refresh": true,
+    "force_refresh": false,
     "updated": "2026-12-16"
   },
   "012354": {
@@ -7670,7 +7670,7 @@
   "013552": {
     "tier": "C",
     "pending": null,
-    "force_refresh": true,
+    "force_refresh": false,
     "updated": "2026-12-16"
   },
   "013561": {
