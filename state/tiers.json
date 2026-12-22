@@ -7670,7 +7670,7 @@
   "013552": {
     "tier": "C",
     "pending": null,
-    "force_refresh": true,
+    "force_refresh": false,
     "updated": "2026-12-22"
   },
   "013561": {
