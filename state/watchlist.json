@@ -2394,5 +2394,23 @@
     "entry_manager_tenure": 3.0006844626967832,
     "entry_aum_chg": -0.0565,
     "last_check": "entered"
+  },
+  "010341": {
+    "fund_code": "010341",
+    "fund_name": "招商产业精选股票A",
+    "status": "watching",
+    "trigger_reason": "manager_changes_2",
+    "trigger_flags": "",
+    "enter_date": "2026-12-24",
+    "review_deadline": "2027-06-24",
+    "periods": 0,
+    "last_review": "2026-12-24",
+    "entry_calmar": 0.04808288957789085,
+    "entry_calmar_source": "entry_value",
+    "entry_quadrant": "小盘价值",
+    "entry_manager_changes": 2.0,
+    "entry_manager_tenure": 2.524298425735797,
+    "entry_aum_chg": 0.0274,
+    "last_check": "entered"
   }
 }
