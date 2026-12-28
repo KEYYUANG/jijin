@@ -1227,20 +1227,21 @@
   "009994": {
     "fund_code": "009994",
     "fund_name": "嘉实创新先锋混合A",
-    "status": "watching",
+    "status": "reactivated",
     "trigger_reason": "manager_changes_3",
     "trigger_flags": "",
     "enter_date": "2026-11-14",
     "review_deadline": "2027-05-14",
     "periods": 0,
-    "last_review": "2026-11-14",
+    "last_review": "2026-12-28",
     "entry_calmar": 0.2860978239827053,
     "entry_calmar_source": "entry_value",
     "entry_quadrant": "大盘成长",
     "entry_manager_changes": 3.0,
     "entry_manager_tenure": 2.193018480492813,
     "entry_aum_chg": -0.3691,
-    "last_check": "entered"
+    "last_check": "trigger_resolved",
+    "reactivated_date": "2026-12-28"
   },
   "010381": {
     "fund_code": "010381",
