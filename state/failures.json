@@ -375,359 +375,359 @@
     "attempts": 2
   },
   "029239": {
-    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "reason": "净值序列不足(7)",
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "029541": {
     "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "029751": {
-    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "reason": "净值序列不足(2)",
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "029858": {
-    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "reason": "净值序列不足(2)",
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "030020": {
     "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "030025": {
     "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "030080": {
     "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "030273": {
     "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "031030": {
-    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "reason": "净值序列不足(1)",
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "031059": {
-    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "reason": "净值序列不足(4)",
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "031100": {
     "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "031132": {
     "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "031308": {
     "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "031311": {
     "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "031321": {
     "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "031351": {
     "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "031366": {
     "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "031418": {
     "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "031428": {
     "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "031437": {
     "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "031446": {
     "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "031458": {
     "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "031471": {
     "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "031479": {
     "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "031521": {
-    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "reason": "净值序列不足(11)",
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "031523": {
     "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "031527": {
     "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "031539": {
     "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "031548": {
     "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "031551": {
     "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "031552": {
     "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "031553": {
     "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "031554": {
     "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "031557": {
     "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "031559": {
     "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "031565": {
     "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "031599": {
     "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "031766": {
     "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "031772": {
     "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "031775": {
     "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "031781": {
     "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "031838": {
     "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "031853": {
     "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "031885": {
-    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "reason": "净值序列不足(11)",
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "032022": {
-    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "reason": "净值序列不足(11)",
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "032034": {
-    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "reason": "净值序列不足(12)",
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "032035": {
-    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "reason": "净值序列不足(11)",
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "032039": {
-    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "reason": "净值序列不足(10)",
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "032046": {
-    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "reason": "净值序列不足(19)",
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "032051": {
-    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "reason": "净值序列不足(11)",
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "032052": {
-    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "reason": "净值序列不足(11)",
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "032053": {
-    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "reason": "净值序列不足(10)",
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "032064": {
-    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "reason": "净值序列不足(11)",
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "032065": {
-    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "reason": "净值序列不足(10)",
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "032071": {
-    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "reason": "净值序列不足(19)",
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "032100": {
-    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "reason": "净值序列不足(11)",
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "032129": {
-    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "reason": "净值序列不足(19)",
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "032138": {
     "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "032143": {
-    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "reason": "净值序列不足(10)",
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "032144": {
-    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "reason": "净值序列不足(10)",
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "032145": {
-    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "reason": "净值序列不足(12)",
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "032146": {
-    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "reason": "净值序列不足(19)",
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "032147": {
-    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "reason": "净值序列不足(12)",
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "032230": {
-    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "reason": "净值序列不足(11)",
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "032235": {
-    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "reason": "净值序列不足(11)",
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "032239": {
-    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "reason": "净值序列不足(11)",
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "032240": {
-    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "reason": "净值序列不足(11)",
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "032245": {
-    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "reason": "净值序列不足(12)",
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "032246": {
-    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "reason": "净值序列不足(12)",
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "032248": {
-    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "reason": "净值序列不足(12)",
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "032250": {
-    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
-    "last_try": "2026-11-30",
-    "attempts": 1
+    "reason": "净值序列不足(12)",
+    "last_try": "2026-12-30",
+    "attempts": 2
   },
   "019351": {
     "reason": "净值序列不足(162)",
@@ -5357,6 +5357,91 @@
   "034027": {
     "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
     "last_try": "2026-12-28",
+    "attempts": 1
+  },
+  "028595": {
+    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
+    "last_try": "2026-12-30",
+    "attempts": 1
+  },
+  "029844": {
+    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
+    "last_try": "2026-12-30",
+    "attempts": 1
+  },
+  "032323": {
+    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
+    "last_try": "2026-12-30",
+    "attempts": 1
+  },
+  "033543": {
+    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
+    "last_try": "2026-12-30",
+    "attempts": 1
+  },
+  "033613": {
+    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
+    "last_try": "2026-12-30",
+    "attempts": 1
+  },
+  "033614": {
+    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
+    "last_try": "2026-12-30",
+    "attempts": 1
+  },
+  "033615": {
+    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
+    "last_try": "2026-12-30",
+    "attempts": 1
+  },
+  "033616": {
+    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
+    "last_try": "2026-12-30",
+    "attempts": 1
+  },
+  "033618": {
+    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
+    "last_try": "2026-12-30",
+    "attempts": 1
+  },
+  "033619": {
+    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
+    "last_try": "2026-12-30",
+    "attempts": 1
+  },
+  "033622": {
+    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
+    "last_try": "2026-12-30",
+    "attempts": 1
+  },
+  "033623": {
+    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
+    "last_try": "2026-12-30",
+    "attempts": 1
+  },
+  "033624": {
+    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
+    "last_try": "2026-12-30",
+    "attempts": 1
+  },
+  "033626": {
+    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
+    "last_try": "2026-12-30",
+    "attempts": 1
+  },
+  "033628": {
+    "reason": "净值序列不足(3)",
+    "last_try": "2026-12-30",
+    "attempts": 1
+  },
+  "033629": {
+    "reason": "净值序列不足(3)",
+    "last_try": "2026-12-30",
+    "attempts": 1
+  },
+  "033722": {
+    "reason": "KeyError: \"None of [Index(['date', 'nav'], dtype='str')] are in the [c",
+    "last_try": "2026-12-30",
     "attempts": 1
   }
 }
